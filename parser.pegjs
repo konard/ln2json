@@ -40,6 +40,6 @@ multiLineValueLink = "(" v:multiLineValues ")" { return createLink(null, v); }
 pointLink = id:(identity) { return createLink(id, []); }
 singleLinePointLink = __ l:pointLink __ { return l; }
 multiLinePointLink = "(" _ l:pointLink _ ")" { return l; }
-identity = [0-9a-zA-Zа-яёА-ЯЁ]+
+identity = [0-9a-zA-Zа-яёА-ЯЁ\-_]+
 __ = [ \t]*
 _ = [ \t\n\r]*
